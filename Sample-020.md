@@ -1,14 +1,14 @@
-020 Edits
-Scope
+# 020 Edits
+## Scope
 {Plain English explanation of what the task does here here}
 
-Special knowledge
+## Special knowledge
 {Any special knowledge would go here. For example, how to create Loops}
 
-Steps
-Loop 1: Repeat until 0 changes
+## Steps
+_Loop 1: Repeat until 0 changes_
 Remove double spaces.
-	(^=020  .*\s)\s
+(^=020  .*\s)\s
 $1
 
 Remove spaces at the end of the field.
