@@ -8,25 +8,25 @@
 ## Steps
 _Loop 1: Repeat until 0 changes_
 Remove double spaces.
-(^=020  .*\s)\s
-$1
+### (^=020  .*\s)\s
+### $1
 
 Remove spaces at the end of the field.
-(^=020.*)\s$
-$1
+### (^=020.*)\s$
+### $1
 
 Delete $c and all data after.
-(^=020.*)\$c.*
-$1
+### (^=020.*)\$c.*
+### $1
 
 Remove unnecessary punctuation at the end of the field.
-(^=020.*)[:;]$
-$1
+### (^=020.*)[:;]$
+### $1
 
 Delete subfields with no data.
-(^=020.*)\$.$
-$1
-End of Loop 1
+### (^=020.*)\$.$
+### $1
+_End of Loop 1_
 
 Add parentheses to $q if missing. Repeat until 0 changes.
 (^=020.*[^;]\$q)([^\(].*)
