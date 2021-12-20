@@ -1,0 +1,3 @@
+Welcome to the MarcEdit-Tasks wiki!
+
+We are attempting to write up documentation of all of our various tasks that can run on any set of MARC records. We hope to upload the documentation and the task file itself so others can easily adapt what we've done.
