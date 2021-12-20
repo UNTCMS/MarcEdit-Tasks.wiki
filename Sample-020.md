@@ -7,6 +7,7 @@
 
 ## Steps
 _Loop 1: Repeat until 0 changes_
+
 Remove double spaces.
 
 	(^=020  .*\s)\s
@@ -34,32 +35,32 @@ Delete subfields with no data.
 
 _End of Loop 1_
 
-Add parentheses to $q if missing. Repeat until 0 changes.
+Add parentheses to $q if missing. _Loop: Repeat until 0 changes._
 
 	(^=020.*[^;]\$q)([^\(].*)
 	$1($2)
 
-Add missing space before colon or semicolon in parentheses. Repeat until 0 changes.
+Add missing space before colon or semicolon in parentheses. _Loop: Repeat until 0 changes._
 
 	(^=020.*\(.*\S)([:;])
 	$1 $2
 
-Add space after colon or semicolon in parentheses if missing and not followed by $. Repeat until 0 changes.
+Add space after colon or semicolon in parentheses if missing and not followed by $. _Loop: Repeat until 0 changes._
 
 	(^=020.*\(.*[:;])([^\s\$])
 	$1 $2
 
-Replace colon-space in parentheses with ;$q. Repeat until 0 changes.
+Replace colon-space in parentheses with ;$q. _Loop: Repeat until 0 changes._
 
 	(^=020.*\(.*\s):\s
 	$1;$q
 
-Replace semicolon-space in parentheses with ;$q. Repeat until 0 changes.
+Replace semicolon-space in parentheses with ;$q. _Loop: Repeat until 0 changes._
 
 	(^=020.*\(.*\s;)\s
 	$1$q
 
-Add $q before parenthesis. Repeat until 0 changes.
+Add $q before parenthesis. _Loop: Repeat until 0 changes._
 
 	(^=020.*)\s(\(.*)
 	$1$q$2
@@ -67,12 +68,12 @@ Add $q before parenthesis. Repeat until 0 changes.
 	(^=020.*[^q])(\(.*)
 	$1$q$2
 
-If more than one set of parentheses, combine into a single set. Repeat until 0 changes.
+If more than one set of parentheses, combine into a single set. _Loop: Repeat until 0 changes._
 
 	(^=020.*\$q\(.*)\)\$q\(
 	$1 ;$q
 
-Remove parentheses within parentheses. Repeat until 0 changes.
+Remove parentheses within parentheses. _Loop: Repeat until 0 changes._
 
 	(^=020.*\$q\([^\)]+)\$q\((.*)\)(.*\))
 	$1 ;$q$2$3
