@@ -1,21 +1,23 @@
-# 020 Edits
+# {Tag #} Edits
 
 ### Link to task file:
-https://github.com/UNTCMS/MarcEdit-Tasks/
+{insert the link to the task file itself here}
 
 ## Scope
-{Plain English explanation of what the task does here here}
+{Plain English explanation of what the task does here}
 
 ## Special knowledge
 {Any special knowledge would go here. For example, how to create Loops}
 
 ## Steps
-Remove double spaces.
+{English version of the step}
 
-	(^=020  .*\s)\s
-	$1
+	{regex find all}
+	{regex replace}
 
-Remove spaces at the end of the field.
+{Be sure that you have an actual tab in Word if copying and pasting; otherwise, you can copy and paste the tab above. I can't figure out how to insert a tab here in GitHub}
 
-	(^=020.*)\s$
-	$1
+{For formatting nicety, include a return/line break between each step plus before and after a find/replace entry}
+
+{one you are done editing this page, go to the table of contents and add a link to the new field, following the format of the other entries}
+
