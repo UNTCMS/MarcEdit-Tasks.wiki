@@ -1,6 +1,6 @@
 # {Tag #} Edits
 
-### Link to task file:
+## Link to task file:
 {insert the link to the task file itself here}
 
 ## Scope
