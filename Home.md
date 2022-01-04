@@ -5,3 +5,4 @@ We are attempting to write up documentation of all of our various tasks that can
 ## Table of Contents
 
 ### [020](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/020)
+### [588](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/588)
