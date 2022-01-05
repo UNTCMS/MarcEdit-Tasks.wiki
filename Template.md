@@ -14,6 +14,17 @@
 
 	{regex find all}
 	{regex replace}
+	Search options: {match case}
+
+{English version of the step}
+
+	{regex find all}
+	{regex replace}
+	Search options: {match case}
+
+	{regex find all}
+	{regex replace}
+	Search options: {match case}
 
 {Be sure that you have an actual tab in Word if copying and pasting; otherwise, you can copy and paste the tab above. I can't figure out how to insert a tab here in GitHub}
 
