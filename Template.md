@@ -12,19 +12,30 @@
 ## Steps
 {English version of the step}
 
+	Replace all
 	{regex find all}
 	{regex replace}
 	Search options: {match case}
 
 {English version of the step}
 
+	Replace all
 	{regex find all}
 	{regex replace}
 	Search options: {match case}
 
+	Replace all
 	{regex find all}
 	{regex replace}
 	Search options: {match case}
+
+{English version of the step}
+
+	Swap field utility
+	Original data: 
+		Field: 
+	Modified data: 
+		Field: 
 
 {Be sure that you have an actual tab in Word if copying and pasting; otherwise, you can copy and paste the tab above. I can't figure out how to insert a tab here in GitHub}
 
