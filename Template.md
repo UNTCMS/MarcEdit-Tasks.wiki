@@ -41,5 +41,7 @@
 
 {For formatting nicety, include a return/line break between each step plus before and after a find/replace entry}
 
+{Be sure to include all information for the boxes to check and/or fill out}
+
 {one you are done editing this page, go to the table of contents and add a link to the new field, following the format of the other entries}
 
