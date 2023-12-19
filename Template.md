@@ -17,7 +17,7 @@
 	{regex replace}
 	Search options: {match case}
 
-{Testing how to indent the following:}
+{Three ` in the line above and below mimic the tabs if you don't want copy the tab from word:}
 
 ```
 Replace all
@@ -46,7 +46,7 @@ Search options: {match case}
 	Modified data: 
 		Field: 
 
-{Be sure that you have an actual tab in Word if copying and pasting; otherwise, you can copy and paste the tab above. I can't figure out how to insert a tab here in GitHub}
+{Be sure that you have an actual tab in Word if copying and pasting; otherwise, you can copy and paste the tab above. Or instead of using the tab in GitHub, you can add 3 ` in a line above and below what you want to indent}
 
 {For formatting nicety, include a return/line break between each step plus before and after a find/replace entry}
 
