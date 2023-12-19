@@ -17,6 +17,15 @@
 	{regex replace}
 	Search options: {match case}
 
+{Testing how to indent the following:}
+
+```
+Replace all
+{regex find all}
+{regex replace}
+Search options: {match case}
+```
+
 {English version of the step}
 
 	Replace all
