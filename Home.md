@@ -5,5 +5,6 @@ We are attempting to write up documentation of all of our various tasks that can
 ## Table of Contents
 
 ### [020](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/020)
-### [588](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/588)
 ### [100_600_700-punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/100_600_700_punctuation_corrections)
+### [245_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_punctuation_corrections)
+### [588](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/588)
