@@ -1,7 +1,7 @@
 # 100_600_700 punctuation corrections
 
 ## Link to task file:
-{insert the link to the task file itself here}
+https://github.com/UNTCMS/MarcEdit-Tasks/blob/0fe24f3feafdbad0fabed3f81df5fbf1daaafb96/100_600_700_punctuation_corrections.task
 
 ## Scope
 Deletes unnecessary spaces, corrects punctuation before $d and $e, and deletes commas before $q and $c in 100, 600, and 700 fields. You will need to adapt the find queries if you have 110, 610, or 710 fields that need editing; change =[167]00 to =[167]10 or =[167][01]0 to find all X00 and X10 fields.
