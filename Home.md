@@ -8,4 +8,5 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [100_600_700-punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/100_600_700_punctuation_corrections)
 ### [245_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_punctuation_corrections)
 ### [245_filing_indicator_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_filing_indicator_corrections)
+### [26X_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/26X_punctuation_corrections)
 ### [588](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/588)
