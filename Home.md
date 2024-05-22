@@ -4,8 +4,8 @@ We are attempting to write up documentation of all of our various tasks that can
 
 ## Table of Contents
 
-### [006_fixes_non-book_coding](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/006_fixes_non%E2%80%90book_coding)
 ### [001_delete_prefix_leading_zeros_ending_slash](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/001_delete_prefix_leading_zeros_ending_slash)
+### [006_fixes_non-book_coding](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/006_fixes_non%E2%80%90book_coding)
 ### [020](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/020)
 ### [100_600_700_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/100_600_700_punctuation_corrections)
 ### [245_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_punctuation_corrections)
