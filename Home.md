@@ -4,6 +4,7 @@ We are attempting to write up documentation of all of our various tasks that can
 
 ## Table of Contents
 
+### [001_delete_prefix_leading_zeros_ending_slash](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/001_delete_prefix_leading_zeros_ending_slash)
 ### [020](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/020)
 ### [100_600_700_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/100_600_700_punctuation_corrections)
 ### [245_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_punctuation_corrections)
