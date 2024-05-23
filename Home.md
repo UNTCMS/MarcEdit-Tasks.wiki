@@ -10,6 +10,7 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [020](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/020)
 ### [050_Part_I](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/050_Part_I)
 ### [050_Part_II](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/050_Part_II)
+### [050_Part_III](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/050_Part_III)
 ### [100_600_700_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/100_600_700_punctuation_corrections)
 ### [245_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_punctuation_corrections)
 ### [245_filing_indicator_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_filing_indicator_corrections)
