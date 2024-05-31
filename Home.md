@@ -12,6 +12,7 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [050_Part_II](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/050_Part_II)
 ### [050_Part_III](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/050_Part_III)
 ### [100_600_700_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/100_600_700_punctuation_corrections)
+### [245_Electronic_Resource_Removal](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_Electronic_Resource_Removal)
 ### [245_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_punctuation_corrections)
 ### [245_filing_indicator_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_filing_indicator_corrections)
 ### [26x_publication_copyright](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/26x_Publication_Copyright)
