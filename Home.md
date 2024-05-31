@@ -17,4 +17,5 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [245_filing_indicator_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/245_filing_indicator_corrections)
 ### [26x_publication_copyright](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/26x_Publication_Copyright)
 ### [26X_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/26X_punctuation_corrections)
+### [300_I](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/300_I)
 ### [588](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/588)
