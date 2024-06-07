@@ -23,3 +23,4 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [504_Part_II](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/504_Part_II)
 ### [504_Part_III](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/504_Part_III)
 ### [588](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/588)
+### [655](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/655)
