@@ -19,5 +19,5 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [26X_punctuation_corrections](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/26X_punctuation_corrections)
 ### [300_I](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/300_I)
 ### [300_II](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/300_II)
-### [504_Part_I](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/Home/_edit)
+### [504_Part_I](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/504_Part_I)
 ### [588](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/588)
