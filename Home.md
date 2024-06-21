@@ -22,6 +22,7 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [300_II](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/300_II)
 ### [300_delete_digital](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/300_delete_digital)
 ### [300_print_to_online](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/300_print_to_online)
+### [33x](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/33x)
 ### [490](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/490)
 ### [504_Part_I](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/504_Part_I)
 ### [504_Part_II](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/504_Part_II)
