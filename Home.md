@@ -13,6 +13,7 @@ We are attempting to write up documentation of all of our various tasks that can
 ### [006_music or maps code](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/006_music-or-maps-code)
 ### [006_serial code](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/006_serial-code)
 ### [007_fixes_ebook_coding](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/007_fixes_ebook_coding)
+### [007_map_codes](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/007_map_code)
 ### [020](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/020)
 ### [050_Part_I](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/050_Part_I)
 ### [050_Part_II](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/050_Part_II)
