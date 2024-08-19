@@ -5,6 +5,7 @@ We are attempting to write up documentation of all of our various tasks that can
 ## Table of Contents
 
 ### [LDR_serial code](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/LDR-serial-code)
+### [LDR_music code](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/LDR_music-code)
 ### [001_delete_prefix_leading_zeros_ending_slash](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/001_delete_prefix_leading_zeros_ending_slash)
 ### [006_fixes_ebook_coding](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/006_fixes_ebook_coding)
 ### [006_fixes_non-book_coding](https://github.com/UNTCMS/MarcEdit-Tasks/wiki/006_fixes_non%E2%80%90book_coding)
