@@ -39,7 +39,7 @@ Find: [leave blank]
 
 ## 050 Part 1b
 Generate Call numbers in MarcEdit
-(Tools > Call Number Tools > Generate Call numbers
+(Tools > Call Number Tools > Generate Call numbers)
 ```
 Insert Instructions: 
 Check "Add to all records"
