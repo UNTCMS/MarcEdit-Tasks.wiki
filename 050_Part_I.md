@@ -4,24 +4,67 @@
 https://github.com/UNTCMS/MarcEdit-Tasks/blob/54950e8a378852acaf9e7c629d4fcf8b8c1b7edc/050_Part_I.task
 
 ## Scope
-Part I of III in a set of tasks for editing and selecting call numbers for e-resources.
+Part I of III in a set of tasks for editing and selecting call numbers for e-resources. See part b below for instructions before part II.
 
 ## Pre-run step
 Before running the task, find and delete any unwanted call numbers from field 090.
 
 ## Steps
 Copy all 050 fields to 090, delete source field.
-```
 
-Copy field utility
-Original data: 
-Field: 050
-Modified data: 
+```
+**Copy field data**
+Source Field: 050
+Find in Field: [leave blank]
+Destination Field: 090
+Check "delete source field"
+```
+Swap 090 fields with subfields a and b back to 050
+
+```
+**Swap field utility**
+
+Original Data: 
 Field: 090
-Select "delete source field."
+Indicators: [leave blank]
+Subfields: ab
+Find: $b
+
+Modified Data: 
+Field: 050
+Indicators: [leave blank]
+Subfields: ab
+Find: [leave blank]
 ```
 
-{Be sure to include all information for the boxes to check and/or fill out}
+## 050 Part 1b
+Generate Call numbers in MarcEdit
+(Tools > Call Number Tools > Generate Call numbers
+```
+Insert Instructions: 
+Check "Add to all records"
+Click "Choose classification"
+```
+```
+Classifications: 
+Check "Library of Congress"
+Click "Choose subject options"
+```
+```
+Uncheck the FAST options here
+Click "Set Options"
+```
+```
+Check "calculate cutters and dates" 
+Cuttering Subfield: $b
 
-{one you are done editing this page, go to the table of contents and add a link to the new field, following the format of the other entries}
+Unselect "Append Flag to Date"
+
+Unselect "Append Date Exceptions"
+
+Check "use subfield z for matching"
+
+"Insert if the following fields are not present": 050
+
+"Insert generated classifications into the following field": 090 indicators \7 subfield a
 
