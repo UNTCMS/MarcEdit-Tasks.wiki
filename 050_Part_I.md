@@ -1,7 +1,7 @@
 # 050_Part_I Edits
 
 ## Link to task file:
-https://github.com/UNTCMS/MarcEdit-Tasks/commit/b65d7c33d2382e7725c8d2ff685d86c3bc533da7
+https://github.com/UNTCMS/MarcEdit-Tasks/blob/b65d7c33d2382e7725c8d2ff685d86c3bc533da7/050_Part_I.task
 
 ## Scope
 Part I of III in a set of tasks for editing and selecting call numbers for e-resources. See part b below for instructions before part II.
