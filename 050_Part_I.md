@@ -1,15 +1,24 @@
 # 050_Part_I Edits
 
 ## Link to task file:
-https://github.com/UNTCMS/MarcEdit-Tasks/blob/54950e8a378852acaf9e7c629d4fcf8b8c1b7edc/050_Part_I.task
+https://github.com/UNTCMS/MarcEdit-Tasks/commit/b65d7c33d2382e7725c8d2ff685d86c3bc533da7
 
 ## Scope
 Part I of III in a set of tasks for editing and selecting call numbers for e-resources. See part b below for instructions before part II.
 
-## Pre-run step
-Before running the task, find and delete any unwanted call numbers from field 090.
+## Special knowledge
+You will need an OCLC API for Metadata and will need to set it up via OCLC API integration setting in MarcEdit
 
 ## Steps
+Delete existing 090 fields
+
+```
+**Add/Delete Field Utility**
+Field: 090
+Accept all other settings
+Click "Delete Field"
+```
+
 Copy all 050 fields to 090, delete source field.
 
 ```
